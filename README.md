@@ -177,8 +177,7 @@ The suite runs offline in about ten seconds. It checks:
 ├── tableau/
 │   ├── fvastairstep.twb
 │   └── data/             # CSV extracts written by `export` (forecast_eval.csv not committed)
-├── tests/
-└── .github/workflows/ci.yml
+└── tests/
 ```
 
 ## License
